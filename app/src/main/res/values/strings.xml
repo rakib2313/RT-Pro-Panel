@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">RT Pro Panel</string>
+    <string name="brand_subtitle">RT ZENE // ANDROID 15 EDITION</string>
+    <string name="overlay_channel_name">RT Pro Overlay Service</string>
+    <string name="overlay_channel_description">Keeps the floating crosshair, FOV reticle, and control bubble active over other apps.</string>
+    <string name="overlay_notification_title">RT Pro Panel Active</string>
+    <string name="overlay_notification_stop">Stop Overlay</string>
+    <string name="cd_brand_logo">RT Pro Panel Tactical Emblem</string>
+    <string name="cd_hero_banner">Cyberpunk Tactical HUD Background</string>
+</resources>

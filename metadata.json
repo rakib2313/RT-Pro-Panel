@@ -1,0 +1,8 @@
+{
+  "name": "RT Pro Panel",
+  "description": "Cyberpunk gaming utility with floating crosshair overlay, FOV circle, aim trainer, real device performance telemetry, and authorized telemetry connector.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
